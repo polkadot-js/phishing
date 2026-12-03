@@ -31,6 +31,12 @@
 		"zapto.org"
 	],
 	"deny": [
+		"phantom-us.com",
+		"trezor-eu.com",
+		"leiger.co.com",
+		"tronlink-app.co.com",
+		"us-atomic.org",
+		"exodus.ltd",
 		"0-chain.com",
 		"000000000000000000000deadburn.pages.dev",
 		"074ff59hdo02j37aj-ch9in201.pages.dev",
