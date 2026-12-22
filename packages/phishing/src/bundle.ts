@@ -110,6 +110,8 @@ async function retrieveHostCache (allowCached = true, root = '*'): Promise<Cache
 
 function checkHostParts (items: CacheHostList['parts'], hostParts: string[]): boolean {
   return items.some((parts) =>
+    // ignore empty/unparseable list entries so they do not match every host
+    (parts.length > 0) &&
     // out list entry needs to have the same (or less) parts
     (parts.length <= hostParts.length) &&
     // ensure each section matches
